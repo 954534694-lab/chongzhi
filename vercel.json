@@ -3,7 +3,13 @@
     {
       "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.aichong.online" }],
-      "destination": "https://aichong.online/:1",
+      "destination": "https://aichong.online/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "chongzhi99.com" }],
+      "destination": "https://aichong.online/plus?src=cz99&path=$1",
       "permanent": true
     }
   ]
